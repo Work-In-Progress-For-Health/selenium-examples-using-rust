@@ -2,6 +2,7 @@
 name = "selenium-examples-using-rust"
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.99"
 
 [dependencies]
 thirtyfour = "*" # Thirtyfour is a Selenium / WebDriver library for Rust, for automated website UI testing.
